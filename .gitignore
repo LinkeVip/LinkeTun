@@ -1,0 +1,5 @@
+module/bin/
+module/geo/
+dist/
+*.log
+*.bak

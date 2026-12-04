@@ -1,0 +1,16 @@
+tunnel:
+  name: tun0
+  mtu: 8500
+  ipv4: 198.18.0.1
+  ipv6: 'fc00::1'
+  post-up-script: /data/adb/linketun/conf/up.sh
+  pre-down-script: /data/adb/linketun/conf/down.sh
+socks5:
+  port: 1080
+  address: 127.0.0.1
+  udp: udp
+  mark: 8388608
+misc:
+  log-file: /data/adb/linketun/logs/tunnel.log
+  log-level: warn
+  pid-file: /data/adb/linketun/run/tun.pid
