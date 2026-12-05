@@ -1,0 +1,6 @@
+id=LinkeTun
+name=LinkeTun
+version=2.2.3
+versionCode=25
+author=Linke
+description=LinkeTun 是基于 Xray-core 与 hev-socks5-tunnel 的 Root 级 TUN 代理模块，内置 WebUI，支持订阅、节点分组、分应用代理、IPv6 绕过与内核更新。
