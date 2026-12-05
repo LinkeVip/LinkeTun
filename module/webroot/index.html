@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LinkeTun</title>
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-main">
+    <div class="grow">
+      <div class="app-title" id="pageTitle">概览</div>
+      <div class="app-sub" id="pageSub">LinkeTun · Xray</div>
+    </div>
+    <span class="status-pill" id="statusPill"><i></i><span id="statusText">检测中</span></span>
+    <button class="icon-btn" id="settingsBtn" aria-label="设置">⚙</button>
+  </div>
+</header>
+
+<main id="view" class="view"><div class="empty">正在加载…</div></main>
+
+<nav class="bottom-nav">
+  <button class="nav-item active" data-tab="home">
+    <svg viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1z"/></svg>
+    <span>概览</span>
+  </button>
+  <button class="nav-item" data-tab="nodes">
+    <svg viewBox="0 0 24 24"><path d="M5 6h14M5 12h14M5 18h9"/></svg>
+    <span>节点</span>
+  </button>
+  <button class="nav-item" data-tab="subs">
+    <svg viewBox="0 0 24 24"><path d="M7 17a4 4 0 0 1 .6-8 5.5 5.5 0 0 1 10.5 1.6A3.6 3.6 0 0 1 17.5 18H7z"/></svg>
+    <span>订阅</span>
+  </button>
+  <button class="nav-item" data-tab="rules">
+    <svg viewBox="0 0 24 24"><path d="M4 7h9M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>
+    <span>规则</span>
+  </button>
+</nav>
+
+<div class="toast" id="toast"></div>
+<div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+<section class="sheet" id="sheet" hidden></section>
+
+<script src="xray.js?v=2026120510"></script>
+<script src="app.js?v=2026120510"></script>
+</body>
+</html>
