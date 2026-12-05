@@ -5,7 +5,13 @@
 LinkeTun 是以 **Xray-core** 为内核、**hev-socks5-tunnel** 创建 TUN 的 Root 模块，不占用 VpnService，内置 WebUI。
 
 ## 更新
-
+- 修复 supervisor 大小写匹配导致重复 watchdog、发热
+- up.sh 降为每 30 秒执行
+- iptables 全部加 -w 5，避免 xtables 锁冲突
+- state.json 权限改为 600
+- 卸载时清理运行目录和临时文件
+- dnsproxy 存活判断只匹配真实进程
+- 探测失败冷却时间指数增长
 - 修复：安装脚本没有复制 `dnsproxy`，导致 DoH DNS 代理此前从未生效；现在 `127.0.0.1:5353` DoH 正常启动
 - 改进：接口检测跳过 `NO-CARRIER` / `state DOWN` 的网卡，支持 `rmnet_data5/6`，优先复用仍在线的已记录接口
 - 改进：记录接口 IP，接口地址变化时同样触发核心重启（不再只看接口名）
@@ -64,7 +70,7 @@ subs.tsv / sub_<id>.yaml / p_<id>.yaml
 
 ## 安装
 
-刷入 `LinkeTun-Xray-v2.1.0.zip`。如果设备上还有旧版代理模块，请先停用，避免两个 TUN 冲突。
+刷入 `LinkeTun.zip`。如果设备上还有其他xray代理模块，请先停用，避免两个 TUN 冲突。
 
 ## 构建
 
