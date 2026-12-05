@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/KernelSU-Modules/tools/main/schemas/module.schema.json
+schemaVersion: 1
+id: linketun
+name: LinkeTun
+summary: 基于 Xray-core 与 hev-socks5-tunnel 的 Root 级 TUN 代理模块，内置 WebUI，支持订阅、节点分组、分应用代理与 IPv6 绕过。
+description: README.md
+license: MIT
+homepage: https://github.com/linkevip/LinkeTun
+support: https://github.com/linkevip/LinkeTun/issues
+tags: [network, proxy, tun]
+icon: module/icon.png
+compatibility:
+  architectures: [arm64-v8a]
+release:
+  assetPattern: "LinkeTun-Xray-*.zip"
